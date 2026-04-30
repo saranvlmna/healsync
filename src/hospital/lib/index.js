@@ -1,0 +1,14 @@
+const hospital = {};
+hospital.create = require('./create.hospital');
+hospital.addDoctor = require('./add.doctor');
+hospital.mapDept = require('./map.dept');
+hospital.listDoctors = require('./doctor.list');
+hospital.generateDutySchedule = require('./generateDutySchedule');
+hospital.saveSchedule = require('./saveSchedule');
+hospital.getUpcomingWeekSchedule = require('./getUpcomingWeekSchedule');
+hospital.getDashboard = require('./getDashboard');
+hospital.getTodayShifts = require('./getTodayShifts');
+hospital.getScheduleData = require('./getScheduleData');
+hospital.scheduleList = require('./schedule.list');
+hospital.findSchedule = require('./schedule.find');
+module.exports = hospital;
